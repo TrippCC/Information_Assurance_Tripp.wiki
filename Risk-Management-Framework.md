@@ -81,7 +81,7 @@ Provide the system with the correct requirement to remain safe and secure
 
 Register the system with programs of the organization 
 
-# Step 2
+# Step 2 Categorization
 
 ### System Description
 
@@ -95,7 +95,7 @@ Organize the system into categories and make note of the results
 
 Review the results and approve/disapprove of them
 
-# Step 3 
+# Step 3 Selection
 
 ### Control Selection
 
@@ -121,7 +121,7 @@ Create and implement a system that continuously monitors the viability and make 
 
 Go over the plans and review them making sure that meets all requirements and most optimally complete the job
 
-# Step 4
+# Step 4 Implementation
 
 ### Control Implementation
 
@@ -131,7 +131,7 @@ Incorporate the security and privacy plans that were created
 
 Keep this information updated as needed based on the implemented controls
 
-# Step 5
+# Step 5 Assessment
 
 ### Assessor Selection
 
@@ -157,11 +157,11 @@ Go through the remediation actions and assess whether they need to be updated
 
 Use the recommendations and the assessment reports to create the plan of action and milestones
 
-# Step 6
+# Step 6 Authorization
 
 ### Authorization Package
 
-Create the authorization package and submit for approval to an authorization offical
+Create the authorization package and submit for approval to an authorization official
 
 ### Risk Analysis and Determination
 
@@ -179,7 +179,7 @@ Determine if the risks from the operation, information systems, or provision is 
 
 Create a report that highlights the defect in the controls that could cause risk
 
-# Step 7
+# Step 7 Monitoring
 
 ### System and Environment Changes
 
