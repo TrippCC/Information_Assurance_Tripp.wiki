@@ -83,6 +83,8 @@ Register the system with programs of the organization
 
 # Step 2 Categorization
 
+The goal in this step is to determine the impact of risk and organize them in a way that verifies CIA
+
 ### System Description
 
 Make note of system characteristics
@@ -96,6 +98,8 @@ Organize the system into categories and make note of the results
 Review the results and approve/disapprove of them
 
 # Step 3 Selection
+
+The goal of this step is to manipulate documents to fit the controls that are necessary to protect CIA
 
 ### Control Selection
 
@@ -121,7 +125,9 @@ Create and implement a system that continuously monitors the viability and make 
 
 Go over the plans and review them making sure that meets all requirements and most optimally complete the job
 
-# Step 4 Implementation
+# Step 4 Implementation 
+
+The goal of this step is to incorporate the controls and create baselines for the systems
 
 ### Control Implementation
 
@@ -131,7 +137,9 @@ Incorporate the security and privacy plans that were created
 
 Keep this information updated as needed based on the implemented controls
 
-# Step 5 Assessment
+# Step 5 Assessment 
+
+The purpose of this step is to make sure that the controls that were selected are correct and operating correctly
 
 ### Assessor Selection
 
@@ -157,7 +165,9 @@ Go through the remediation actions and assess whether they need to be updated
 
 Use the recommendations and the assessment reports to create the plan of action and milestones
 
-# Step 6 Authorization
+# Step 6 Authorization 
+
+The goal of this step is to get approval from someone higher in the food chain to make sure all basis are being covered
 
 ### Authorization Package
 
@@ -179,7 +189,9 @@ Determine if the risks from the operation, information systems, or provision is 
 
 Create a report that highlights the defect in the controls that could cause risk
 
-# Step 7 Monitoring
+# Step 7 Monitoring 
+
+The goal of this step is to make sure the continuous monitoring remains continuous. In addition, update the required parties on new events that could pose risk
 
 ### System and Environment Changes
 
