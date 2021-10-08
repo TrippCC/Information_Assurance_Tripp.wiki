@@ -1,10 +1,10 @@
 ## Analyzing Risk
 
-■ Threats are any possible events that might have an adverse impact on the confidentiality, integrity, and/or availability of our information or information systems. 
+* Threats are any possible events that might have an adverse impact on the confidentiality, integrity, and/or availability of our information or information systems. 
 
-■ Vulnerabilities are weaknesses in our systems or controls that could be exploited by a threat. 
+* Vulnerabilities are weaknesses in our systems or controls that could be exploited by a threat. 
 
-■ Risks occur at the intersection of a vulnerability and a threat that might exploit that vulnerability. A threat without a corresponding vulnerability does not pose a risk, nor does a vulnerability without a corresponding threat.
+* Risks occur at the intersection of a vulnerability and a threat that might exploit that vulnerability. A threat without a corresponding vulnerability does not pose a risk, nor does a vulnerability without a corresponding threat.
 
 * External Risks - Originate from outside source
 
