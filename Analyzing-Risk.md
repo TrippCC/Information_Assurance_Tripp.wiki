@@ -18,7 +18,7 @@
 
 * Software compliance/licensing risks - risk to customers when software doesn't work properly
 
-Risk Severity = Likelihood * Impact
+* Risk Severity = Likelihood * Impact
 
 * Quantitative risk assessments use numeric data in the analysis, resulting in assessments that allow the very straightforward prioritization of risks. 
 * Qualitative risk assessments substitute subjective judgments and categories for strict numerical analysis, allowing the assessment of risks that are difficult to quantify.
