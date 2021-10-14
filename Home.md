@@ -2,3 +2,4 @@
 
 [Risk Management Framework](https://github.com/TrippCC/Information_Assurance_Tripp/wiki/Risk-Management-Framework)
 
+[Analyzing Risk](https://github.com/TrippCC/Information_Assurance_Tripp/wiki/Analyzing-Risk-(CompTIA-Security--Study-Guide-:-Exam-SY0-601))
