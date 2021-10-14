@@ -6,3 +6,5 @@
 
 [Risk Management Process](https://github.com/TrippCC/Information_Assurance_Tripp/wiki/Risk-Management-Process-(Slides-Presentation-notes))
 
+[Summarize Risk Management Processes and Concepts](https://github.com/TrippCC/Information_Assurance_Tripp/wiki/Summarize-Risk-Management-Processes-and-Concepts)
+
