@@ -45,8 +45,8 @@ Technical, To protect communication of PHI over open networks
 
 Requires entities to provide notification following a breach of protected health information
 Needs to be reported “without reasonable delay” or could result in HIPPA Violation
->500 people must notify prominent media outlet
-<500 people Notify HHS 
+If more than 500 people are affected they must notify media outlet, HHS, and those individuals that were affected 
+If less than 500 people are affected the just have to notify HHS and the individuals that were affected 
 
 ### Final Omnibus Rule
 
